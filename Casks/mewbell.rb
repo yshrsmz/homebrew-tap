@@ -1,13 +1,13 @@
 cask "mewbell" do
-  version "0.7.2"
-  sha256 "e205e98f662778526b747dcc17e9e40aee235eb61848fd8cee394bd65047a46d"
+  version "0.8.0"
+  sha256 "39526e0a520ae6050b82b4d1c85ad569fc20a222711c61a73e484ee4ba150261"
 
   url "https://github.com/yshrsmz/mewbell/releases/download/v#{version}/Mewbell-#{version}.zip"
   name "Mewbell"
   desc "Menu bar app for GitHub notifications across gh CLI accounts"
   homepage "https://github.com/yshrsmz/mewbell"
 
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Mewbell.app"
 
