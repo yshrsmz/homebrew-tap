@@ -1,6 +1,6 @@
 cask "mewbell" do
-  version "0.7.0"
-  sha256 "a3fba0c391f062980bc45f26c8127b648eb10c7d8ebf0f290b2edcfc3ca35fcd"
+  version "0.7.2"
+  sha256 "e205e98f662778526b747dcc17e9e40aee235eb61848fd8cee394bd65047a46d"
 
   url "https://github.com/yshrsmz/mewbell/releases/download/v#{version}/Mewbell-#{version}.zip"
   name "Mewbell"
